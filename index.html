@@ -369,6 +369,37 @@ footer{background:var(--night);color:#fff;min-height:80svh;display:grid;grid-tem
   .plan{grid-template-columns:1fr;gap:4px}
   .plans,.visit{padding:24px 20px}
 }
+/* ---------- casos: cuadrícula completa, sin espacios vacíos ---------- */
+.work{padding:clamp(96px,10vw,160px) var(--mr) clamp(96px,10vw,160px) var(--m)}
+.wgrid{grid-template-columns:repeat(3,1fr);gap:48px 24px}
+.whead{grid-column:1/-1;grid-row:auto;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end;margin-bottom:8px}
+.whead h2{grid-column:1;grid-row:1;text-align:left}
+.whead p{grid-column:2;grid-row:1}
+.whead h2{font-size:clamp(36px,4vw,64px);line-height:.95}
+.whead p{margin-top:0;font-size:18px;max-width:46ch;color:var(--ink)}
+.t1,.t2,.t3,.t4,.t5,.t6{grid-column:auto;grid-row:auto}
+.tile .im,.tile .im.w,.tile .im.p{position:relative;aspect-ratio:1/1}
+.tile .im::after{content:"▶  Ver caso";position:absolute;left:12px;bottom:12px;background:rgba(17,17,17,.82);color:#fff;font-size:14px;font-weight:500;padding:6px 10px;transition:background .2s}
+.tile:hover .im::after,.tile:focus-visible .im::after{background:#fff;color:var(--ink)}
+.tile .capt{margin-top:14px}
+.tile .capt b{font-size:15px;color:var(--soft);font-weight:500}
+.tile .capt em{font-size:18px;line-height:1.25}
+@media (max-width:1000px){
+  .wgrid{grid-template-columns:repeat(2,1fr)}
+  .whead{grid-template-columns:1fr}
+  .whead p{grid-column:1;grid-row:2}
+}
+@media (max-width:700px){
+  .wgrid{grid-template-columns:repeat(2,1fr);gap:28px 12px}
+  .whead,.t1,.t2,.t3,.t4,.t5,.t6{grid-column:auto;grid-row:auto}
+  .whead{grid-column:1/-1}
+  .whead h2{font-size:9vw}
+  .whead p{font-size:16px}
+  .tile .capt em{font-size:15px}
+  .tile .capt b{font-size:13px}
+  .tile .im::after{font-size:12px;left:8px;bottom:8px;padding:4px 7px}
+  .tile .im,.tile .im.w,.tile .im.p{aspect-ratio:4/5}
+}
 </style>
 </head>
 <body>
@@ -554,7 +585,7 @@ footer{background:var(--night);color:#fff;min-height:80svh;display:grid;grid-tem
 
   <section class="work" id="casos" aria-labelledby="t-work">
     <div class="wgrid">
-      <div class="whead rv"><h2 id="t-work">Casos de control operativo</h2><p>Operaciones reales que pasaron de archivos sueltos a procesos medidos y trazables.</p></div>
+      <div class="whead"><h2 id="t-work">Casos de control operativo</h2><p>Operaciones reales que pasaron de archivos sueltos a procesos medidos y trazables.</p></div>
       <a class="tile t1 rv" style="--i:0" href="https://www.youtube.com/shorts/7vKwz0YrxUM" target="_blank" rel="noopener"><div class="im w"><img src="https://i.ytimg.com/vi/7vKwz0YrxUM/oardefault.jpg" width="1080" height="1920" alt="Video del caso Armada Nacional" loading="lazy"></div><div class="capt"><b>Armada Nacional · WMS</b><em>Control e inventario de misión crítica</em></div></a>
       <a class="tile t2 rv" style="--i:1" href="https://www.youtube.com/shorts/jlMbhYOtcu4" target="_blank" rel="noopener"><div class="im p"><img src="https://i.ytimg.com/vi/jlMbhYOtcu4/oardefault.jpg" width="1080" height="1920" alt="Video del caso Inducargo" loading="lazy"></div><div class="capt"><b>Inducargo · TMS</b><em>Control logístico, rastreo y gestión de transporte</em></div></a>
       <a class="tile t3 rv" style="--i:2" href="https://www.youtube.com/shorts/SKHYBMfZAvo" target="_blank" rel="noopener"><div class="im p"><img src="https://i.ytimg.com/vi/SKHYBMfZAvo/oardefault.jpg" width="1080" height="1920" alt="Video del caso Rizobacter" loading="lazy"></div><div class="capt"><b>Rizobacter · CRM</b><em>Control de fuerza de ventas y trazabilidad comercial</em></div></a>
