@@ -337,6 +337,38 @@ footer{background:var(--night);color:#fff;min-height:80svh;display:grid;grid-tem
   .sim-stage canvas{height:300px}
   .vb{font-size:14px;padding:6px 8px}
 }
+/* ---------- soporte de hardware y redes ---------- */
+.it{padding-block:clamp(96px,10vw,160px)}
+.it-head{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end;margin-bottom:56px}
+.it-head h2{font-weight:700;font-size:clamp(36px,4vw,64px);line-height:.95;letter-spacing:-0.045em}
+.it-head p{font-size:18px;max-width:48ch}
+.it-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.it-groups h3{font-size:var(--lead);font-weight:700;letter-spacing:-0.02em;padding-bottom:14px;margin-bottom:16px;border-bottom:3px solid var(--ink)}
+.it-groups ul{display:flex;flex-direction:column;gap:12px;font-size:17px}
+.it-groups li{display:flex;gap:10px}
+.it-groups li::before{content:"→";flex:none}
+.it-plans{display:grid;grid-template-columns:1.3fr 1fr;gap:4px;margin-top:64px}
+.plans{background:var(--paper-2);padding:32px}
+.plans h3{font-size:var(--lead);font-weight:700;letter-spacing:-0.02em;margin-bottom:20px}
+.plan{display:grid;grid-template-columns:200px 1fr;gap:16px;padding:14px 0;font-size:17px}
+.plan+.plan{border-top:2px solid #fff}
+.plan b{font-weight:700}
+.visit{background:var(--ink);color:#fff;padding:32px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.visit .vt{font-size:18px;font-weight:500}
+.visit .vp{font-size:clamp(40px,4vw,56px);font-weight:700;letter-spacing:-0.04em;line-height:1}
+.visit .vp small{font-size:18px;font-weight:500;letter-spacing:0}
+.visit p{font-size:17px;max-width:42ch}
+.visit .vn{font-size:14px;color:#c9c9c5}
+.btn.inv{background:#fff;color:var(--ink)}
+.btn.inv:hover{background:#d9d9d6}
+@media (max-width:1000px){
+  .it-head,.it-plans{grid-template-columns:1fr}
+  .it-groups{grid-template-columns:1fr;gap:40px}
+}
+@media (max-width:700px){
+  .plan{grid-template-columns:1fr;gap:4px}
+  .plans,.visit{padding:24px 20px}
+}
 </style>
 </head>
 <body>
@@ -349,7 +381,7 @@ footer{background:var(--night);color:#fff;min-height:80svh;display:grid;grid-tem
   <div class="mast" aria-label="Casos de control operativo en video">
     <div class="bar">
       <a class="wm" href="#inicio" aria-label="Focus Tech, inicio"><svg viewBox="0 0 3919 1167" aria-hidden="true"><use href="#wm"/></svg></a>
-      <nav aria-label="Principal"><a href="#simulador">Simulador</a><a href="#servicios">Servicios</a><a href="#casos">Casos</a><a href="#agente-ia">Agente IA</a><a href="#diagnostico">Contacto</a></nav>
+      <nav aria-label="Principal"><a href="#simulador">Simulador</a><a href="#servicios">Servicios</a><a href="#soporte">Soporte TI</a><a href="#casos">Casos</a><a href="#agente-ia">Agente IA</a><a href="#diagnostico">Contacto</a></nav>
       <div class="act"><a class="btn red" href="#diagnostico">Solicitar diagnóstico</a></div>
     </div>
     <a style="grid-area:a" href="https://www.youtube.com/shorts/7vKwz0YrxUM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/7vKwz0YrxUM/oardefault.jpg" width="1080" height="1920" alt="Armada Nacional: Control e inventario de misión crítica"><span class="cap">Armada Nacional · WMS</span></a><div class="t-ink" style="grid-area:b" aria-hidden="true"></div><a class="dk" style="grid-area:c" href="https://www.youtube.com/shorts/jlMbhYOtcu4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/jlMbhYOtcu4/oardefault.jpg" width="1080" height="1920" alt="Inducargo: Control logístico, rastreo y gestión de transporte" loading="lazy"><span class="cap">Inducargo · TMS</span></a><div class="t-paper dk" style="grid-area:d" aria-hidden="true"></div><a class="dk" style="grid-area:e" href="https://www.youtube.com/shorts/SKHYBMfZAvo" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/SKHYBMfZAvo/oardefault.jpg" width="1080" height="1920" alt="Rizobacter: Control de fuerza de ventas y trazabilidad comercial" loading="lazy"><span class="cap">Rizobacter · CRM</span></a><div class="t-grey" style="grid-area:f" aria-hidden="true"></div><a style="grid-area:g" href="https://www.youtube.com/shorts/lafbWt-DHyM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/lafbWt-DHyM/oardefault.jpg" width="1080" height="1920" alt="Avilés y Asociados: Automatización del flujo de cobranza y gestión de cartera" loading="lazy"><span class="cap">Avilés y Asociados · ARM / CMS</span></a><div class="t-paper dk" style="grid-area:h" aria-hidden="true"></div><div class="t-ink dk" style="grid-area:i" aria-hidden="true"></div>
@@ -469,6 +501,57 @@ footer{background:var(--night);color:#fff;min-height:80svh;display:grid;grid-tem
     </div>
   </section>
 
+  <section class="it frame" id="soporte" aria-labelledby="t-it">
+    <div class="it-head">
+      <h2 id="t-it" class="rv">Soporte de hardware y redes</h2>
+      <p class="rv" style="--i:1">El control de tu operación depende de que los equipos y la red funcionen. Nuestro equipo técnico instala, mantiene y repara la infraestructura de tu empresa, y la deja integrada con tus sistemas.</p>
+    </div>
+    <div class="it-groups">
+      <div class="rv" style="--i:1">
+        <h3>Equipos</h3>
+        <ul>
+          <li>Mantenimiento preventivo de computadores</li>
+          <li>Reparación de computadores con hasta 4 años de uso</li>
+          <li>Ensamblaje de computadores a la medida</li>
+          <li>Instalación de impresoras, biométricos, tablets y terminales de mano, conectados a tu sistema</li>
+          <li>Gestión de garantías con el fabricante</li>
+        </ul>
+      </div>
+      <div class="rv" style="--i:2">
+        <h3>Redes</h3>
+        <ul>
+          <li>Instalación de puntos de acceso Wi-Fi</li>
+          <li>Puntos de red cableados</li>
+          <li>Configuración de firewall Fortigate: conexión a internet, red interna y políticas de seguridad</li>
+          <li>Soporte remoto por hora</li>
+        </ul>
+      </div>
+      <div class="rv" style="--i:3">
+        <h3>Seguridad</h3>
+        <ul>
+          <li>Instalación de cámaras IP con grabador (NVR)</li>
+          <li>Acceso a tus cámaras desde el celular</li>
+          <li>Garantía de 6 meses sobre la instalación</li>
+        </ul>
+      </div>
+    </div>
+    <div class="it-plans">
+      <div class="plans rv">
+        <h3>Planes de soporte</h3>
+        <div class="plan"><b>Por evento</b><span>Pagas solo cada visita o cada hora de soporte que necesites.</span></div>
+        <div class="plan"><b>Bolsa de horas</b><span>Horas prepagadas cada mes, en sitio o remotas, con atención prioritaria.</span></div>
+        <div class="plan"><b>Mensual por equipo</b><span>Una cuota fija por cada equipo cubierto, con mantenimiento preventivo incluido.</span></div>
+      </div>
+      <div class="visit rv" style="--i:1">
+        <p class="vt">Visita técnica de diagnóstico</p>
+        <p class="vp">USD 35 <small>+ IVA</small></p>
+        <p>Revisamos el problema en tu empresa y te entregamos un informe con la solución y su costo. Si apruebas el trabajo, la visita se descuenta.</p>
+        <a class="btn inv" id="it-visit" href="https://wa.me/593989890288" target="_blank" rel="noopener">Solicitar visita técnica <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <p class="vn">Precio en Guayaquil. Samborondón, Durán y vía a la costa: USD 45 + IVA. Equipos, repuestos y materiales se cotizan aparte.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="work" id="casos" aria-labelledby="t-work">
     <div class="wgrid">
       <div class="whead rv"><h2 id="t-work">Casos de control operativo</h2><p>Operaciones reales que pasaron de archivos sueltos a procesos medidos y trazables.</p></div>
@@ -533,6 +616,7 @@ footer{background:var(--night);color:#fff;min-height:80svh;display:grid;grid-tem
         <option>Administración e indicadores financieros</option>
         <option>Atención y agendamiento</option>
         <option>Producción y planta</option>
+        <option>Soporte de hardware y redes</option>
         <option>Otra</option>
       </select>
       <p class="ferr" id="f-err" role="alert" hidden>Completa tu nombre, tu empresa y el área.</p>
@@ -545,7 +629,7 @@ footer{background:var(--night);color:#fff;min-height:80svh;display:grid;grid-tem
 <footer>
   <div class="fcols frame">
     <ul><li>Oficina</li><li>Edificio Platinum II, of. 708, piso 7</li><li>Ciudad Milenium, La Aurora</li><li>Av. León Febres Cordero</li></ul>
-    <ul><li>Firma</li><li><a href="#servicios">Servicios</a></li><li><a href="#casos">Casos de control operativo</a></li><li><a href="#agente-ia">Agente IA 24/7</a></li><li><a href="#diagnostico">Diagnóstico operativo</a></li></ul>
+    <ul><li>Firma</li><li><a href="#servicios">Servicios</a></li><li><a href="#soporte">Soporte de hardware y redes</a></li><li><a href="#casos">Casos de control operativo</a></li><li><a href="#agente-ia">Agente IA 24/7</a></li><li><a href="#diagnostico">Diagnóstico operativo</a></li></ul>
     <ul><li>Síguenos</li><li><a href="https://www.youtube.com/@focustechinc" target="_blank" rel="noopener">YouTube @focustechinc</a></li></ul>
     <ul><li>Contacto</li><li><a href="https://wa.me/593989890288" target="_blank" rel="noopener">WhatsApp +593 98 989 0288</a></li><li><a href="#diagnostico">Solicitar diagnóstico</a></li></ul>
   </div>
@@ -743,6 +827,9 @@ footer{background:var(--night);color:#fff;min-height:80svh;display:grid;grid-tem
     document.querySelectorAll('.vb').forEach(function(b){ b.setAttribute('aria-pressed','false'); b.addEventListener('click', function(){ show(b.dataset.k); }); });
   })();
 
+  // visita técnica -> WhatsApp con mensaje
+  var iv = document.getElementById('it-visit');
+  if (iv) iv.href = 'https://wa.me/593989890288?text=' + encodeURIComponent('Hola Focus Tech, quiero solicitar una visita técnica de diagnóstico.\nEmpresa: \nProblema: ');
   // formulario de diagnóstico -> WhatsApp
   var f = document.getElementById('dform');
   if (f) f.addEventListener('submit', function(ev){
