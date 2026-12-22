@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Focus Tech · Ingeniería de Operaciones y Automatización</title>
-<meta name="description" content="Focus Tech es una firma de ingeniería de operaciones y automatización digital en Guayaquil: diseño de control operativo, KPIs, sistemas de trazabilidad, agentes de IA y dashboards 3D.">
+<title>Focus Tech · Procesos, sistemas, equipos y soporte TI</title>
+<meta name="description" content="Focus Tech, Guayaquil: consultoría de procesos operativos y administrativos, desarrollo web y de sistemas, venta de equipos para operaciones (tablets, impresoras de etiquetas, lectores de código) y soporte de hardware y redes.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201301%20947%22%3E%3Cpath%20fill%3D%22%23111111%22%20fill-rule%3D%22evenodd%22%20d%3D%22M569%20667L571%20946L1295%20947L1301%20944L1301%20848L1298%20846L696%20846L691%20841L691%20770L695%20762L1258%20761L1260%20667L1257%20664L573%20664ZM569%20487L569%20578L573%20582L1298%20582L1301%20578L1301%20486L1298%20483L573%20483ZM2%20484L0%20577L4%20582L402%20583L405%20589L404%20943L407%20947L504%20946L503%20483ZM1%20420L90%20420L90%20260L94%20255L503%20255L504%20165L4%20164L0%20170ZM0%208L0%2085L6%2090L1099%2089L1127%2094L1161%20113L1180%20130L1202%20163L1208%20188L1209%20223L1203%20256L1192%20277L1175%20298L1151%20317L1126%20329L1104%20333L763%20333L744%20330L717%20317L679%20281L668%20262L663%20241L657%20165L571%20165L569%20175L578%20275L603%20330L654%20383L678%20398L731%20418L762%20422L1108%20422L1143%20417L1200%20393L1246%20354L1272%20318L1297%20262L1301%20229L1297%20162L1266%2094L1232%2055L1199%2029L1140%205L1112%201L5%200Z%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://api.fontshare.com">
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
@@ -400,6 +400,49 @@ footer{background:var(--night);color:#fff;min-height:80svh;display:grid;grid-tem
   .tile .im::after{font-size:12px;left:8px;bottom:8px;padding:4px 7px}
   .tile .im,.tile .im.w,.tile .im.p{aspect-ratio:4/5}
 }
+/* ---------- líneas de negocio ---------- */
+.lines{padding-block:0 clamp(72px,8vw,120px)}
+.lines-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.line{display:flex;flex-direction:column;gap:12px;background:var(--paper-2);padding:28px 24px 26px;text-decoration:none;color:var(--ink);transition:background .2s,color .2s}
+.line h3{font-size:var(--lead);font-weight:700;letter-spacing:-0.02em;line-height:1.1}
+.line p{font-size:16px;flex:1}
+.line .more{font-weight:500;font-size:15px;display:inline-flex;align-items:center;gap:8px}
+.line:hover,.line:focus-visible{background:var(--ink);color:#fff}
+/* ---------- desarrollo ---------- */
+.dev{padding-block:clamp(96px,10vw,160px)}
+.dev-head{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end;margin-bottom:56px}
+.dev-head h2,.eq-head h2{font-weight:700;font-size:clamp(36px,4vw,64px);line-height:.95;letter-spacing:-0.045em}
+.dev-head p,.eq-head p{font-size:18px;max-width:48ch}
+.dev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 24px}
+.dev-grid h3{font-size:var(--lead);font-weight:700;letter-spacing:-0.02em;padding-bottom:12px;margin-bottom:12px;border-bottom:3px solid var(--ink)}
+.dev-grid p{font-size:17px}
+.dev-note{margin-top:48px;font-size:18px}
+/* ---------- equipos ---------- */
+.eq{background:var(--ink);color:#fff;padding-block:clamp(96px,10vw,160px)}
+.eq-head{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end;margin-bottom:48px}
+.eq-head p{color:#d6d6d3}
+.eq-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.prod{background:#1f1f1e;padding:28px 24px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.prod h3{font-size:var(--lead);font-weight:700;letter-spacing:-0.02em;line-height:1.1}
+.prod p{font-size:16px;color:#d6d6d3;flex:1}
+.eq-kit{margin-top:4px;background:#fff;color:var(--ink);padding:32px;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.eq-kit h3{font-size:clamp(24px,2.4vw,34px);font-weight:700;letter-spacing:-0.03em}
+.eq-kit p{margin-top:8px;font-size:17px;max-width:60ch}
+.eq-kit .btn{flex:none}
+.eq-steps{list-style:none;padding:0;margin:48px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:s}
+.eq-steps li{font-size:16px;color:#d6d6d3;display:flex;flex-direction:column;gap:6px}
+.eq-steps b{color:#fff;font-size:18px;font-weight:700}
+@media (max-width:1000px){
+  .lines-grid,.eq-grid{grid-template-columns:1fr 1fr}
+  .dev-head,.eq-head{grid-template-columns:1fr}
+  .dev-grid{grid-template-columns:1fr 1fr}
+  .eq-steps{grid-template-columns:1fr 1fr}
+}
+@media (max-width:700px){
+  .lines-grid,.eq-grid,.dev-grid,.eq-steps{grid-template-columns:1fr}
+  .eq-kit{flex-direction:column;align-items:flex-start;padding:24px 20px}
+  .line,.prod{padding:22px 20px}
+}
 </style>
 </head>
 <body>
@@ -412,24 +455,34 @@ footer{background:var(--night);color:#fff;min-height:80svh;display:grid;grid-tem
   <div class="mast" aria-label="Casos de control operativo en video">
     <div class="bar">
       <a class="wm" href="#inicio" aria-label="Focus Tech, inicio"><svg viewBox="0 0 3919 1167" aria-hidden="true"><use href="#wm"/></svg></a>
-      <nav aria-label="Principal"><a href="#simulador">Simulador</a><a href="#servicios">Servicios</a><a href="#soporte">Soporte TI</a><a href="#casos">Casos</a><a href="#agente-ia">Agente IA</a><a href="#diagnostico">Contacto</a></nav>
+      <nav aria-label="Principal"><a href="#servicios">Consultoría</a><a href="#desarrollo">Desarrollo</a><a href="#equipos">Equipos</a><a href="#soporte">Soporte TI</a><a href="#casos">Casos</a><a href="#diagnostico">Contacto</a></nav>
       <div class="act"><a class="btn red" href="#diagnostico">Solicitar diagnóstico</a></div>
     </div>
     <a style="grid-area:a" href="https://www.youtube.com/shorts/7vKwz0YrxUM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/7vKwz0YrxUM/oardefault.jpg" width="1080" height="1920" alt="Armada Nacional: Control e inventario de misión crítica"><span class="cap">Armada Nacional · WMS</span></a><div class="t-ink" style="grid-area:b" aria-hidden="true"></div><a class="dk" style="grid-area:c" href="https://www.youtube.com/shorts/jlMbhYOtcu4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/jlMbhYOtcu4/oardefault.jpg" width="1080" height="1920" alt="Inducargo: Control logístico, rastreo y gestión de transporte" loading="lazy"><span class="cap">Inducargo · TMS</span></a><div class="t-paper dk" style="grid-area:d" aria-hidden="true"></div><a class="dk" style="grid-area:e" href="https://www.youtube.com/shorts/SKHYBMfZAvo" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/SKHYBMfZAvo/oardefault.jpg" width="1080" height="1920" alt="Rizobacter: Control de fuerza de ventas y trazabilidad comercial" loading="lazy"><span class="cap">Rizobacter · CRM</span></a><div class="t-grey" style="grid-area:f" aria-hidden="true"></div><a style="grid-area:g" href="https://www.youtube.com/shorts/lafbWt-DHyM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/lafbWt-DHyM/oardefault.jpg" width="1080" height="1920" alt="Avilés y Asociados: Automatización del flujo de cobranza y gestión de cartera" loading="lazy"><span class="cap">Avilés y Asociados · ARM / CMS</span></a><div class="t-paper dk" style="grid-area:h" aria-hidden="true"></div><div class="t-ink dk" style="grid-area:i" aria-hidden="true"></div>
   </div>
   <div class="title frame" id="inicio">
     <div class="stand">
-      <p><b>Desarrollo tecnológico con criterio operativo.</b> Nuestro equipo combina experiencia en tecnología, operaciones, procesos y análisis de datos: analizamos el flujo de tu negocio, diseñamos la arquitectura de control y construimos la tecnología que la ejecuta.</p>
+      <p><b>Tecnología completa para tu operación.</b> Analizamos tus procesos, desarrollamos tus sistemas y tu web, te proveemos los equipos y mantenemos tu infraestructura funcionando. Un solo equipo con experiencia en tecnología, operaciones, procesos y análisis de datos.</p>
       <div class="ctas">
-        <a class="btn" href="#diagnostico">Solicitar Diagnóstico Operativo <svg class="arrow"><use href="#i-arrow"/></svg></a>
-        <a class="ul" href="#casos">Ver Casos de Control Operativo</a>
+        <a class="btn" href="#diagnostico">Solicitar diagnóstico <svg class="arrow"><use href="#i-arrow"/></svg></a>
+        <a class="ul" href="#lineas">Ver lo que hacemos</a>
       </div>
     </div>
-    <h1><span class="sr">Focus Tech: desarrollo tecnológico con criterio operativo. </span><span class="ln" aria-hidden="true"><span>Tu operación,</span></span><span class="ln" aria-hidden="true"><span>bajo control.</span></span></h1>
+    <h1><span class="sr">Focus Tech: consultoría de procesos, desarrollo web y sistemas, equipos para operaciones y soporte TI. </span><span class="ln" aria-hidden="true"><span>Tu operación,</span></span><span class="ln" aria-hidden="true"><span>bajo control.</span></span></h1>
   </div>
 </header>
 
 <main>
+  <section class="lines frame" id="lineas" aria-labelledby="t-lines">
+    <h2 id="t-lines" class="sr">Lo que hacemos</h2>
+    <div class="lines-grid">
+      <a class="line rv" href="#servicios"><h3>Consultoría de procesos</h3><p>Procesos operativos y administrativos: diagnóstico, KPIs y modelos de control.</p><span class="more">Ver consultoría <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+      <a class="line rv" style="--i:1" href="#desarrollo"><h3>Desarrollo web y sistemas</h3><p>Sitios web, sistemas a la medida, automatización y agentes de IA.</p><span class="more">Ver desarrollo <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+      <a class="line rv" style="--i:2" href="#equipos"><h3>Equipos para operaciones</h3><p>Tablets, impresoras de etiquetas, lectores de código y terminales, instalados.</p><span class="more">Ver equipos <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+      <a class="line rv" style="--i:3" href="#soporte"><h3>Soporte de infraestructura</h3><p>Hardware, redes, Wi-Fi, firewall y cámaras, con planes de soporte.</p><span class="more">Ver soporte <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+    </div>
+  </section>
+
   <section class="problem frame" id="problema" aria-labelledby="t-prob">
     <h2 id="t-prob" class="statement rv" style="--i:1">Si tu operación depende de hojas de cálculo o de la memoria de un colaborador, tu crecimiento tiene un límite.</h2>
     <div class="pains">
@@ -522,13 +575,57 @@ footer{background:var(--night);color:#fff;min-height:80svh;display:grid;grid-tem
   </section>
 
   <section class="features frame" id="servicios" aria-labelledby="t-feat">
-    <div class="fhead"><h2 id="t-feat">Cuatro pilares de control</h2><p>Del diagnóstico del proceso a la tecnología que lo ejecuta y lo mide.</p></div>
+    <div class="fhead"><h2 id="t-feat">Consultoría de procesos</h2><p>Procesos operativos y administrativos: del diagnóstico a la tecnología que los ejecuta y los mide.</p></div>
     <div class="blocks">
       <article class="blk pillar"><h3>Consultoría y diseño de control operativo</h3><p class="desc">Antes de construir, entendemos cómo fluye tu operación y dónde se pierde el control.</p><ul><li>Levantamiento y mapeo de flujos de trabajo</li><li>Diseño de KPIs y modelos de control</li><li>Arquitectura de datos de la operación</li><li>Hoja de ruta de automatización</li></ul></article>
       <article class="blk pillar"><h3>Sistemas core y trazabilidad</h3><p class="desc">Plataformas a la medida que registran cada movimiento de la operación, de punta a punta.</p><ul><li>Producción y control de planta</li><li>Inventarios y bodegas (WMS)</li><li>Logística y transporte (TMS)</li><li>Administración, ventas y cobranza</li></ul></article>
       <article class="blk pillar"><h3>Automatización E2E y agentes con IA</h3><p class="desc">Flujos sin fricción que procesan datos y ejecutan tareas sin intervención manual.</p><ul><li>Procesamiento automático de datos</li><li>Agentes virtuales integrados a tus sistemas</li><li>Atención y agendamiento 24/7</li><li>Integración entre áreas y plataformas</li></ul></article>
       <article class="blk pillar"><h3>Visibilidad avanzada, simulaciones y dashboards 3D</h3><p class="desc">Información clara para decidir con datos, no con intuición.</p><ul><li>Tableros interactivos de KPIs en tiempo real</li><li>Dashboards 3D de la operación</li><li>Gemelos digitales</li><li>Simulación de escenarios operativos</li></ul></article>
       
+    </div>
+  </section>
+
+  <section class="dev frame" id="desarrollo" aria-labelledby="t-dev">
+    <div class="dev-head">
+      <h2 id="t-dev" class="rv">Desarrollo web y sistemas</h2>
+      <p class="rv" style="--i:1">Construimos la tecnología que tu operación necesita, desde tu sitio web hasta el sistema que controla tu bodega. Cada desarrollo parte de entender cómo trabaja tu equipo, por eso se usa y da resultados.</p>
+    </div>
+    <div class="dev-grid">
+      <div class="rv"><h3>Sitios web corporativos</h3><p>Páginas rápidas, profesionales y adaptadas al celular, con tu dominio y formularios que llegan a tu WhatsApp.</p></div>
+      <div class="rv" style="--i:1"><h3>Sistemas a la medida</h3><p>CRM de ventas, inventario (WMS), transporte (TMS), cobranza, talento humano y gestión administrativa.</p></div>
+      <div class="rv" style="--i:2"><h3>Apps web instalables</h3><p>Sistemas que se abren desde el navegador o se instalan en el celular y la tablet, sin pasar por tiendas de aplicaciones.</p></div>
+      <div class="rv" style="--i:3"><h3>Automatización e integraciones</h3><p>Conectamos tus sistemas, hojas de cálculo y correo para que la información fluya sola entre áreas.</p></div>
+      <div class="rv" style="--i:4"><h3>Agentes de inteligencia artificial</h3><p>Asistentes que atienden por WhatsApp y web, agendan citas y responden con los datos de tu negocio, las 24 horas.</p></div>
+      <div class="rv" style="--i:5"><h3>Dashboards e indicadores</h3><p>Tableros con tus KPIs en tiempo real, para decidir con datos y no con intuición.</p></div>
+    </div>
+    <p class="dev-note rv">Sistemas que hoy usan empresas como la Armada Nacional, Inducargo y Rizobacter. <a class="ul" href="#casos">Ver casos</a></p>
+  </section>
+
+  <section class="eq" id="equipos" aria-labelledby="t-eq">
+    <div class="frame">
+      <div class="eq-head">
+        <h2 id="t-eq" class="rv">Equipos para operaciones</h2>
+        <p class="rv" style="--i:1">Te proveemos los equipos que tu operación necesita, configurados e instalados con tu sistema. Bajo pedido, con garantía del fabricante y nuestro soporte.</p>
+      </div>
+      <div class="eq-grid">
+        <div class="prod rv"><h3>Lectores de código de barras</h3><p>De mano, inalámbricos y de mesa, para inventario, despacho y punto de venta.</p><a class="btn inv" data-prod="lectores de código de barras" href="https://wa.me/593989890288" target="_blank" rel="noopener">Cotizar <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+        <div class="prod rv" style="--i:1"><h3>Impresoras de etiquetas</h3><p>De escritorio e industriales, con sus etiquetas y cintas de impresión.</p><a class="btn inv" data-prod="impresoras de etiquetas" href="https://wa.me/593989890288" target="_blank" rel="noopener">Cotizar <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+        <div class="prod rv" style="--i:2"><h3>Terminales móviles</h3><p>Equipos de mano con lector integrado para bodega, ruta y toma de inventario.</p><a class="btn inv" data-prod="terminales móviles" href="https://wa.me/593989890288" target="_blank" rel="noopener">Cotizar <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+        <div class="prod rv" style="--i:3"><h3>Tablets para operación</h3><p>Tablets resistentes para planta, campo y registro de actividades.</p><a class="btn inv" data-prod="tablets para operación" href="https://wa.me/593989890288" target="_blank" rel="noopener">Cotizar <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+      </div>
+      <div class="eq-kit rv">
+        <div>
+          <h3>Kit de control de inventario</h3>
+          <p>Lectores, impresora de etiquetas y tablet, configurados con tu sistema de inventario, instalados y con capacitación para tu equipo.</p>
+        </div>
+        <a class="btn" data-prod="el Kit de control de inventario" href="https://wa.me/593989890288" target="_blank" rel="noopener">Cotizar el kit <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <ol class="eq-steps rv">
+        <li><b>Diagnóstico</b>Definimos qué equipos necesita tu operación.</li>
+        <li><b>Cotización</b>Equipo, configuración, instalación y soporte en una sola propuesta.</li>
+        <li><b>Pedido</b>Con tu anticipo pedimos los equipos.</li>
+        <li><b>Entrega</b>Te los entregamos instalados y funcionando.</li>
+      </ol>
     </div>
   </section>
 
@@ -647,6 +744,8 @@ footer{background:var(--night);color:#fff;min-height:80svh;display:grid;grid-tem
         <option>Administración e indicadores financieros</option>
         <option>Atención y agendamiento</option>
         <option>Producción y planta</option>
+        <option>Desarrollo web o sistema a la medida</option>
+        <option>Compra de equipos para operaciones</option>
         <option>Soporte de hardware y redes</option>
         <option>Otra</option>
       </select>
@@ -660,13 +759,13 @@ footer{background:var(--night);color:#fff;min-height:80svh;display:grid;grid-tem
 <footer>
   <div class="fcols frame">
     <ul><li>Oficina</li><li>Edificio Platinum II, of. 708, piso 7</li><li>Ciudad Milenium, La Aurora</li><li>Av. León Febres Cordero</li></ul>
-    <ul><li>Firma</li><li><a href="#servicios">Servicios</a></li><li><a href="#soporte">Soporte de hardware y redes</a></li><li><a href="#casos">Casos de control operativo</a></li><li><a href="#agente-ia">Agente IA 24/7</a></li><li><a href="#diagnostico">Diagnóstico operativo</a></li></ul>
+    <ul><li>Servicios</li><li><a href="#servicios">Consultoría de procesos</a></li><li><a href="#desarrollo">Desarrollo web y sistemas</a></li><li><a href="#equipos">Equipos para operaciones</a></li><li><a href="#soporte">Soporte de hardware y redes</a></li><li><a href="#casos">Casos de éxito</a></li></ul>
     <ul><li>Síguenos</li><li><a href="https://www.youtube.com/@focustechinc" target="_blank" rel="noopener">YouTube @focustechinc</a></li></ul>
     <ul><li>Contacto</li><li><a href="https://wa.me/593989890288" target="_blank" rel="noopener">WhatsApp +593 98 989 0288</a></li><li><a href="#diagnostico">Solicitar diagnóstico</a></li></ul>
   </div>
   <span></span>
   <div class="fname frame"><svg viewBox="0 0 3919 1167" role="img" aria-label="Focus Tech"><use href="#wm"/></svg></div>
-  <p class="legal frame">© 2026 Focus Tech · Ingeniería de operaciones y automatización digital · Guayaquil, Ecuador</p>
+  <p class="legal frame">© 2026 Focus Tech · Procesos, sistemas, equipos y soporte TI · Guayaquil, Ecuador</p>
 </footer>
 
 <!-- =====================================================================
@@ -858,6 +957,10 @@ footer{background:var(--night);color:#fff;min-height:80svh;display:grid;grid-tem
     document.querySelectorAll('.vb').forEach(function(b){ b.setAttribute('aria-pressed','false'); b.addEventListener('click', function(){ show(b.dataset.k); }); });
   })();
 
+  // cotizar equipos -> WhatsApp con el producto
+  document.querySelectorAll('[data-prod]').forEach(function(a){
+    a.href = 'https://wa.me/593989890288?text=' + encodeURIComponent('Hola Focus Tech, quiero cotizar ' + a.dataset.prod + '.\nEmpresa: \nCantidad aproximada: ');
+  });
   // visita técnica -> WhatsApp con mensaje
   var iv = document.getElementById('it-visit');
   if (iv) iv.href = 'https://wa.me/593989890288?text=' + encodeURIComponent('Hola Focus Tech, quiero solicitar una visita técnica de diagnóstico.\nEmpresa: \nProblema: ');
